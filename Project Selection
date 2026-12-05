@@ -1,1 +1,8 @@
 #Enter Github Project examples below here for us to choose from. 
+
+# A project I found is a "Contact Book CLI app" located at https://github.com/6lackRaven/Contact
+# This project doesn't implement ANY kind of sort function for the contact list search function, so it will run very poorly (and break for duplicate names completely), especially when there is a large list of contacts in someones directory/ list. 
+# The delete search function also runs poorly (O(n) time). First the function loops through the contact list entirely searching for names, then contacts.remove(c) loops through the list again to find the name of the contact to remove it. 
+# Maybe we could implement a key based dictionary like we learned in class this past week to make the search AND delete functions both run in O(1) time? it would be simple to tie a contact name to a key ID value,
+# and this would work for both functions. 
+# Let me know your thoughts on selecting this github as our Final Project! Thanks (👉ﾟヮﾟ)👉
